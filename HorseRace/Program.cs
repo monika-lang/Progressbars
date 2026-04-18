@@ -68,6 +68,21 @@
 
         static void Main(string[] args)
         {
+            Console.WriteLine(@"
+HORSE RACE                
+                   Press Enter to start");
+
+            while (true)
+            {
+                if (Console.KeyAvailable)
+                {
+                    ConsoleKeyInfo key = Console.ReadKey(true);
+                    if (key.Key == ConsoleKey.Enter) {
+                        break;
+                    }
+                }
+            }
+
             Console.Clear();
             origRow = Console.CursorTop;
             origCol = Console.CursorLeft;
